@@ -11,6 +11,7 @@
 Commit the demo/ folder; Render loads it at build time.
 """
 import os
+import re
 
 from django.contrib.auth.models import User
 from django.core import serializers
@@ -52,7 +53,11 @@ class Command(BaseCommand):
         self.stdout.write("Demo profile loves: " + ", ".join(m.title for m in movies))
 
         objs = list(Movie.objects.all()) + [user] + list(Rating.objects.filter(user=user)) + [ob]
-        (out / "fixture.json").write_text(serializers.serialize("json", objs, indent=1), "utf-8")
+        fixture = serializers.serialize("json", objs, indent=1)
+        # The demo user is the only object with a password field. "!" alone is still an
+        # unusable password, without the random string that looks like a leaked secret.
+        fixture = re.sub(r'("password": )"[^"]*"', r'\1"!"', fixture)
+        (out / "fixture.json").write_text(fixture, "utf-8")
         self.stdout.write("Wrote demo/fixture.json (%d movies)" % Movie.objects.count())
 
         os.environ["MOVIEWISE_RECORD"] = "1"

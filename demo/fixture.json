@@ -783,7 +783,7 @@
  "model": "auth.user",
  "pk": 1,
  "fields": {
-  "password": "!Pm7Pzr7aT4pFbf536xtUjOwDKhCtPcYDQSe0uKlE",
+  "password": "!",
   "last_login": null,
   "is_superuser": false,
   "username": "demo",
