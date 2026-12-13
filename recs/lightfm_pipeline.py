@@ -13,15 +13,28 @@ from sklearn.metrics.pairwise import cosine_similarity
 logger = logging.getLogger(__name__)
 ART=os.path.join(settings.MODEL_DIR,'lightfm_artifacts.pkl')
 
+def _rated_movie_ids(user_id):
+    """IDs of every movie the user has rated (any value)."""
+    return set(Rating.objects.filter(user_id=user_id).values_list('movie_id', flat=True))
+
+
+def _top_unrated(ranked, rated_ids, k, key=lambda x: x):
+    """Take k + len(rated_ids) candidates from a ranked list, drop rated ones, keep k."""
+    candidates = ranked[:k + len(rated_ids)]
+    return [c for c in candidates if key(c) not in rated_ids][:k]
+
+
 def content_based_recommendations(user_id, k=12):
     """Content-based recommendations using movie overviews and user preferences."""
     all_movies = list(Movie.objects.all())
     if not all_movies:
         return []
     
+    rated_ids = _rated_movie_ids(user_id)
     user_ratings = Rating.objects.filter(user_id=user_id)
     if not user_ratings:
-        return sorted(all_movies, key=lambda m: (m.vote or 0) * 0.6 + (m.popularity or 0) * 0.4, reverse=True)[:k]
+        popular = sorted(all_movies, key=lambda m: (m.vote or 0) * 0.6 + (m.popularity or 0) * 0.4, reverse=True)
+        return _top_unrated(popular, rated_ids, k, key=lambda m: m.id)
     
     movie_texts = []
     for movie in all_movies:
@@ -34,7 +47,8 @@ def content_based_recommendations(user_id, k=12):
     preferred_movies = [r.movie for r in user_ratings if r.value >= 4]
     
     if not preferred_movies:
-        return sorted(all_movies, key=lambda m: (m.vote or 0) * 0.6 + (m.popularity or 0) * 0.4, reverse=True)[:k]
+        popular = sorted(all_movies, key=lambda m: (m.vote or 0) * 0.6 + (m.popularity or 0) * 0.4, reverse=True)
+        return _top_unrated(popular, rated_ids, k, key=lambda m: m.id)
     
     preferred_indices = [all_movies.index(movie) for movie in preferred_movies if movie in all_movies]
     movie_scores = {}
@@ -55,7 +69,7 @@ def content_based_recommendations(user_id, k=12):
         movie_scores[movie.id] = final_score
 
     sorted_movies = sorted(all_movies, key=lambda m: movie_scores.get(m.id, 0), reverse=True)
-    return sorted_movies[:k]
+    return _top_unrated(sorted_movies, rated_ids, k, key=lambda m: m.id)
 
 def _train_fallback():
     movies=list(Movie.objects.all())
@@ -135,8 +149,8 @@ def topn_for_user(user_id=1, k=12):
                 item_ids=item_indices
             )
 
-            order = np.argsort(-scores)[:k]
-            chosen_db_ids = [items[i] for i in order]
+            ranked_db_ids = [items[i] for i in np.argsort(-scores)]
+            chosen_db_ids = _top_unrated(ranked_db_ids, _rated_movie_ids(user_id), k)
 
             movies = list(Movie.objects.filter(id__in=chosen_db_ids))
             movies.sort(key=lambda m: chosen_db_ids.index(m.id))
@@ -153,7 +167,7 @@ def topn_for_user(user_id=1, k=12):
             if not items:
                 return []
             sorted_items = sorted(items, key=lambda i: scores.get(i, 0), reverse=True)
-            chosen = sorted_items[:k]
+            chosen = _top_unrated(sorted_items, _rated_movie_ids(user_id), k)
             movies = list(Movie.objects.filter(id__in=chosen))
             movies.sort(key=lambda m: chosen.index(m.id))
             return movies
