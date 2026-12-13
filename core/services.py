@@ -12,6 +12,17 @@ class OllamaService:
         self.model = os.getenv("OLLAMA_MODEL", "llama3.2")
     
     def generate_explanation(self, user_context, movie_context):
+        """Recorded explanation first (public demo), else the local Ollama LLM."""
+        from core.demo import recorded, record
+        if os.getenv("MOVIEWISE_RECORD") not in ("1", "true", "yes"):
+            hit = recorded(user_context, movie_context)
+            if hit:
+                return hit
+        text = self._generate(user_context, movie_context)
+        record(user_context, movie_context, text)
+        return text
+
+    def _generate(self, user_context, movie_context):
         """Generate a natural language explanation using local Ollama LLM."""
         prompt = f"""You are a helpful movie recommendation assistant. Based on the user's movie preferences, explain why they might enjoy this specific movie.
 

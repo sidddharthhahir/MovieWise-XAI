@@ -20,3 +20,22 @@ LOGIN_REDIRECT_URL='ui:app'
 LOGOUT_REDIRECT_URL = '/'
 
 LOGIN_URL = 'login'
+
+
+# --- Public portfolio demo (MOVIEWISE_DEMO=1, e.g. on Render) ---------------
+# Visitors are signed in to one shared demo account automatically, and the
+# Llama 3.2 explanations come from demo/explanations.json, recorded on a
+# machine that runs Ollama (python manage.py build_demo). Off by default.
+DEMO = os.getenv("MOVIEWISE_DEMO", "") in ("1", "true", "yes")
+DEMO_USERNAME = "demo"
+if DEMO:
+    MIDDLEWARE.insert(MIDDLEWARE.index('django.contrib.auth.middleware.AuthenticationMiddleware') + 1,
+                      'core.demo.DemoLoginMiddleware')
+    SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
+    CSRF_TRUSTED_ORIGINS = [o.strip() for o in os.getenv("CSRF_TRUSTED_ORIGINS", "").split(",") if o.strip()]
+    STATIC_ROOT = BASE_DIR / 'staticfiles'
+    try:
+        import whitenoise  # noqa: F401
+        MIDDLEWARE.insert(1, 'whitenoise.middleware.WhiteNoiseMiddleware')
+    except ImportError:
+        pass

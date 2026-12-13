@@ -83,3 +83,19 @@ MovieWise-XAI/
 
 - No automated test suite is currently included in the repository.
 - Use `python manage.py check` after configuration changes to validate Django settings.
+
+## Public portfolio demo (Render, free)
+
+`MOVIEWISE_DEMO=1` signs every visitor in to one shared demo account and serves
+the Llama 3.2 explanations that were recorded on a machine running Ollama, so the
+hosted demo needs no LLM. Nothing changes locally unless the variable is set.
+
+1. On your machine, with your catalog ingested and Ollama running `llama3.2`:
+   `python manage.py build_demo --likes "Movie A,Movie B,Movie C"`
+   This writes `demo/fixture.json` (catalog + demo profile) and
+   `demo/explanations.json` (real Llama 3.2 output). Commit the `demo/` folder.
+2. On Render: New → Blueprint → this repo. `render.yaml` sets everything up;
+   enter your free `TMDB_API_KEY` when asked.
+
+Explanations for movies outside the recorded set fall back to the RAG + XAI
+explanation, which is labeled as such in the API response (`type`).

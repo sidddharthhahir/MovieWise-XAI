@@ -1,0 +1,33 @@
+# Render Blueprint for the public portfolio demo (free plan).
+# Before the first deploy, run `python manage.py build_demo` on your own
+# machine (with Ollama running) and commit the demo/ folder it creates.
+# Free plan: sleeps after 15 min idle, about a minute to wake up.
+services:
+  - type: web
+    name: moviewise-demo
+    runtime: python
+    plan: free
+    buildCommand: >
+      pip install -r requirements_minimal.txt gunicorn whitenoise &&
+      (pip install "lightfm==1.17" || echo "LightFM unavailable: using the content-based fallback") &&
+      python manage.py migrate --noinput &&
+      python manage.py loaddata demo/fixture.json &&
+      (python manage.py train_lightfm --epochs=8 || echo "LightFM training skipped") &&
+      python manage.py collectstatic --noinput
+    startCommand: gunicorn project.wsgi --bind 0.0.0.0:$PORT --workers 1 --timeout 120
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: MOVIEWISE_DEMO
+        value: "1"
+      - key: DEBUG
+        value: "0"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ALLOWED_HOSTS
+        value: ".onrender.com"
+      - key: CSRF_TRUSTED_ORIGINS
+        value: "https://*.onrender.com"
+      # Free key from themoviedb.org, for posters and movie details.
+      - key: TMDB_API_KEY
+        sync: false
