@@ -1,0 +1,851 @@
+[
+{
+ "model": "core.movie",
+ "pk": 1,
+ "fields": {
+  "tmdb_id": 1584720,
+  "title": "Recep Ivedik 8 - Part 1: On Tab",
+  "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+  "popularity": 797.2745,
+  "vote": 5.0
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 2,
+ "fields": {
+  "tmdb_id": 1003596,
+  "title": "Avengers: Doomsday",
+  "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+  "popularity": 379.3385,
+  "vote": 7.9
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 3,
+ "fields": {
+  "tmdb_id": 1301248,
+  "title": "Between 2 Families",
+  "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
+  "popularity": 248.0947,
+  "vote": 7.0
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 4,
+ "fields": {
+  "tmdb_id": 1400940,
+  "title": "Clayface",
+  "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+  "popularity": 228.0572,
+  "vote": 7.7
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 5,
+ "fields": {
+  "tmdb_id": 1368337,
+  "title": "The Odyssey",
+  "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+  "popularity": 225.6694,
+  "vote": 8.045
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 6,
+ "fields": {
+  "tmdb_id": 969681,
+  "title": "Spider-Man: Brand New Day",
+  "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+  "popularity": 197.5398,
+  "vote": 8.422
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 7,
+ "fields": {
+  "tmdb_id": 1481600,
+  "title": "Operation Kabul",
+  "overview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
+  "year": "2025",
+  "poster": "https://image.tmdb.org/t/p/w342/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+  "popularity": 179.8327,
+  "vote": 6.955
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 8,
+ "fields": {
+  "tmdb_id": 1300968,
+  "title": "The Hunger Games: Sunrise on the Reaping",
+  "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+  "popularity": 172.8317,
+  "vote": 7.617
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 9,
+ "fields": {
+  "tmdb_id": 1515392,
+  "title": "Bad Day",
+  "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+  "popularity": 162.1936,
+  "vote": 6.232
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 10,
+ "fields": {
+  "tmdb_id": 1170608,
+  "title": "Dune: Part Three",
+  "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+  "popularity": 146.7359,
+  "vote": 5.5
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 11,
+ "fields": {
+  "tmdb_id": 1402181,
+  "title": "Scene",
+  "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+  "popularity": 125.2888,
+  "vote": 7.581
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 12,
+ "fields": {
+  "tmdb_id": 1437511,
+  "title": "How to Rob a Bank",
+  "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+  "popularity": 123.3761,
+  "vote": 6.574
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 13,
+ "fields": {
+  "tmdb_id": 771,
+  "title": "Home Alone",
+  "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+  "year": "1990",
+  "poster": "https://image.tmdb.org/t/p/w342/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+  "popularity": 117.8272,
+  "vote": 7.48
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 14,
+ "fields": {
+  "tmdb_id": 1137888,
+  "title": "The Man with the Bag",
+  "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+  "popularity": 115.1534,
+  "vote": 6.572
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 15,
+ "fields": {
+  "tmdb_id": 791523,
+  "title": "Wildwood",
+  "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+  "popularity": 114.349,
+  "vote": 8.277
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 16,
+ "fields": {
+  "tmdb_id": 693134,
+  "title": "Dune: Part Two",
+  "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+  "year": "2024",
+  "poster": "https://image.tmdb.org/t/p/w342/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+  "popularity": 90.4976,
+  "vote": 8.1
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 17,
+ "fields": {
+  "tmdb_id": 1653298,
+  "title": "Prasert",
+  "overview": "A car rental company owner accidentally witnesses a murder, making him and his family targets of a ruthless gang.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/2iWR5FvZtEElfHsAbCe0RO4NViW.jpg",
+  "popularity": 86.011,
+  "vote": 2.0
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 18,
+ "fields": {
+  "tmdb_id": 755898,
+  "title": "War of the Worlds",
+  "overview": "Will Radford is a top analyst for Homeland Security who tracks potential threats through a mass surveillance program, until one day an attack by an unknown entity leads him to question whether the government is hiding something from him... and from the rest of the world.",
+  "year": "2025",
+  "poster": "https://image.tmdb.org/t/p/w342/yvirUYrva23IudARHn3mMGVxWqM.jpg",
+  "popularity": 83.6986,
+  "vote": 4.039
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 19,
+ "fields": {
+  "tmdb_id": 1765072,
+  "title": "You Can See Everything",
+  "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+  "popularity": 80.1494,
+  "vote": 8.298
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 20,
+ "fields": {
+  "tmdb_id": 1153576,
+  "title": "Street Fighter",
+  "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+  "popularity": 78.722,
+  "vote": 6.507
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 21,
+ "fields": {
+  "tmdb_id": 438631,
+  "title": "Dune",
+  "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+  "year": "2021",
+  "poster": "https://image.tmdb.org/t/p/w342/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+  "popularity": 76.9526,
+  "vote": 7.788
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 22,
+ "fields": {
+  "tmdb_id": 1623160,
+  "title": "Proxies",
+  "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+  "popularity": 75.5778,
+  "vote": 7.955
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 23,
+ "fields": {
+  "tmdb_id": 687163,
+  "title": "Project Hail Mary",
+  "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+  "popularity": 71.2051,
+  "vote": 8.602
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 24,
+ "fields": {
+  "tmdb_id": 157336,
+  "title": "Interstellar",
+  "overview": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
+  "year": "2014",
+  "poster": "https://image.tmdb.org/t/p/w342/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+  "popularity": 70.9416,
+  "vote": 8.495
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 25,
+ "fields": {
+  "tmdb_id": 1423191,
+  "title": "Resident Evil",
+  "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+  "popularity": 70.9013,
+  "vote": 7.525
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 26,
+ "fields": {
+  "tmdb_id": 872585,
+  "title": "Oppenheimer",
+  "overview": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
+  "year": "2023",
+  "poster": "https://image.tmdb.org/t/p/w342/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+  "popularity": 70.46,
+  "vote": 8.022
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 27,
+ "fields": {
+  "tmdb_id": 1255833,
+  "title": "Whalefall",
+  "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+  "popularity": 66.4964,
+  "vote": 7.2
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 28,
+ "fields": {
+  "tmdb_id": 1562642,
+  "title": "Ghost Soldier",
+  "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+  "popularity": 66.395,
+  "vote": 8.5
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 29,
+ "fields": {
+  "tmdb_id": 1741617,
+  "title": "Hansel & Gretel's Halloween",
+  "overview": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
+  "popularity": 64.6023,
+  "vote": 6.792
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 30,
+ "fields": {
+  "tmdb_id": 27205,
+  "title": "Inception",
+  "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
+  "year": "2010",
+  "poster": "https://image.tmdb.org/t/p/w342/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+  "popularity": 62.746,
+  "vote": 8.373
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 31,
+ "fields": {
+  "tmdb_id": 1263337,
+  "title": "Heart of the Beast",
+  "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+  "popularity": 61.7584,
+  "vote": 7.923
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 32,
+ "fields": {
+  "tmdb_id": 278,
+  "title": "The Shawshank Redemption",
+  "overview": "Imprisoned in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, where he puts his accounting skills to work for an amoral warden. During his long stretch in prison, Dufresne comes to be admired by the other inmates -- including an older prisoner named Red -- for his integrity and unquenchable sense of hope.",
+  "year": "1994",
+  "poster": "https://image.tmdb.org/t/p/w342/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+  "popularity": 61.2281,
+  "vote": 8.736
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 33,
+ "fields": {
+  "tmdb_id": 1339713,
+  "title": "Obsession",
+  "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+  "popularity": 60.0726,
+  "vote": 8.142
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 34,
+ "fields": {
+  "tmdb_id": 1058424,
+  "title": "Hope",
+  "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
+  "popularity": 59.8684,
+  "vote": 7.077
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 35,
+ "fields": {
+  "tmdb_id": 155,
+  "title": "The Dark Knight",
+  "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
+  "year": "2008",
+  "poster": "https://image.tmdb.org/t/p/w342/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+  "popularity": 59.6574,
+  "vote": 8.542
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 36,
+ "fields": {
+  "tmdb_id": 858035,
+  "title": "Klara and the Sun",
+  "overview": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+  "popularity": 59.4108,
+  "vote": 6.124
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 37,
+ "fields": {
+  "tmdb_id": 299536,
+  "title": "Avengers: Infinity War",
+  "overview": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
+  "year": "2018",
+  "poster": "https://image.tmdb.org/t/p/w342/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+  "popularity": 57.5705,
+  "vote": 8.245
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 38,
+ "fields": {
+  "tmdb_id": 238,
+  "title": "The Godfather",
+  "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+  "year": "1972",
+  "poster": "https://image.tmdb.org/t/p/w342/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+  "popularity": 57.3753,
+  "vote": 8.691
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 39,
+ "fields": {
+  "tmdb_id": 26817,
+  "title": "Sex and the Single Girl",
+  "overview": "A womanizing reporter for a sleazy tabloid magazine impersonates his hen-pecked neighbor in order to get an expose on renowned psychologist Helen Gurley Brown.",
+  "year": "1964",
+  "poster": "https://image.tmdb.org/t/p/w342/eGGj9foBY4jonHskGq7ysgf2ESR.jpg",
+  "popularity": 56.8344,
+  "vote": 6.6
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 40,
+ "fields": {
+  "tmdb_id": 1538497,
+  "title": "Hexed",
+  "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+  "popularity": 56.7893,
+  "vote": 6.411
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 41,
+ "fields": {
+  "tmdb_id": 24428,
+  "title": "The Avengers",
+  "overview": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
+  "year": "2012",
+  "poster": "https://image.tmdb.org/t/p/w342/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+  "popularity": 56.0184,
+  "vote": 8.087
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 42,
+ "fields": {
+  "tmdb_id": 656908,
+  "title": "Ramayana: Rise of a Legend",
+  "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+  "popularity": 53.2509,
+  "vote": 7.4
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 43,
+ "fields": {
+  "tmdb_id": 671,
+  "title": "Harry Potter and the Philosopher's Stone",
+  "overview": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
+  "year": "2001",
+  "poster": "https://image.tmdb.org/t/p/w342/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+  "popularity": 52.9814,
+  "vote": 7.904
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 44,
+ "fields": {
+  "tmdb_id": 1625106,
+  "title": "Permafrost",
+  "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+  "popularity": 52.7863,
+  "vote": 6.9
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 45,
+ "fields": {
+  "tmdb_id": 1381071,
+  "title": "Godzilla Minus Zero",
+  "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+  "popularity": 52.0593,
+  "vote": 7.607
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 46,
+ "fields": {
+  "tmdb_id": 129,
+  "title": "Spirited Away",
+  "overview": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
+  "year": "2001",
+  "poster": "https://image.tmdb.org/t/p/w342/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+  "popularity": 51.2463,
+  "vote": 8.537
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 47,
+ "fields": {
+  "tmdb_id": 1379537,
+  "title": "The Gallerist",
+  "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+  "popularity": 51.0447,
+  "vote": 6.129
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 48,
+ "fields": {
+  "tmdb_id": 1401586,
+  "title": "Sonic the Hedgehog 4",
+  "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
+  "year": "2027",
+  "poster": "https://image.tmdb.org/t/p/w342/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+  "popularity": 49.7563,
+  "vote": 0.0
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 49,
+ "fields": {
+  "tmdb_id": 1595124,
+  "title": "Steps",
+  "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+  "popularity": 49.282,
+  "vote": 7.4
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 50,
+ "fields": {
+  "tmdb_id": 603,
+  "title": "The Matrix",
+  "overview": "The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth.",
+  "year": "1999",
+  "poster": "https://image.tmdb.org/t/p/w342/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+  "popularity": 48.4774,
+  "vote": 8.267
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 51,
+ "fields": {
+  "tmdb_id": 120,
+  "title": "The Lord of the Rings: The Fellowship of the Ring",
+  "overview": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
+  "year": "2001",
+  "poster": "https://image.tmdb.org/t/p/w342/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+  "popularity": 48.0759,
+  "vote": 8.453
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 52,
+ "fields": {
+  "tmdb_id": 299534,
+  "title": "Avengers: Endgame",
+  "overview": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
+  "year": "2019",
+  "poster": "https://image.tmdb.org/t/p/w342/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+  "popularity": 47.9694,
+  "vote": 8.246
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 53,
+ "fields": {
+  "tmdb_id": 772,
+  "title": "Home Alone 2: Lost in New York",
+  "overview": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+  "year": "1992",
+  "poster": "https://image.tmdb.org/t/p/w342/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
+  "popularity": 46.7353,
+  "vote": 6.805
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 54,
+ "fields": {
+  "tmdb_id": 496243,
+  "title": "Parasite",
+  "overview": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.",
+  "year": "2019",
+  "poster": "https://image.tmdb.org/t/p/w342/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+  "popularity": 46.3895,
+  "vote": 8.489
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 55,
+ "fields": {
+  "tmdb_id": 569094,
+  "title": "Spider-Man: Across the Spider-Verse",
+  "overview": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
+  "year": "2023",
+  "poster": "https://image.tmdb.org/t/p/w342/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+  "popularity": 45.1203,
+  "vote": 8.343
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 56,
+ "fields": {
+  "tmdb_id": 550,
+  "title": "Fight Club",
+  "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
+  "year": "1999",
+  "poster": "https://image.tmdb.org/t/p/w342/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+  "popularity": 44.9038,
+  "vote": 8.438
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 57,
+ "fields": {
+  "tmdb_id": 617126,
+  "title": "The Fantastic 4: First Steps",
+  "overview": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
+  "year": "2025",
+  "poster": "https://image.tmdb.org/t/p/w342/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
+  "popularity": 44.6219,
+  "vote": 6.917
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 58,
+ "fields": {
+  "tmdb_id": 634649,
+  "title": "Spider-Man: No Way Home",
+  "overview": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
+  "year": "2021",
+  "poster": "https://image.tmdb.org/t/p/w342/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+  "popularity": 44.1527,
+  "vote": 7.942
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 59,
+ "fields": {
+  "tmdb_id": 122,
+  "title": "The Lord of the Rings: The Return of the King",
+  "overview": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​",
+  "year": "2003",
+  "poster": "https://image.tmdb.org/t/p/w342/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+  "popularity": 42.863,
+  "vote": 8.51
+ }
+},
+{
+ "model": "core.movie",
+ "pk": 60,
+ "fields": {
+  "tmdb_id": 1567605,
+  "title": "Ebenezer",
+  "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+  "year": "2026",
+  "poster": "https://image.tmdb.org/t/p/w342/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
+  "popularity": 42.6948,
+  "vote": 7.5
+ }
+},
+{
+ "model": "auth.user",
+ "pk": 1,
+ "fields": {
+  "password": "!Pm7Pzr7aT4pFbf536xtUjOwDKhCtPcYDQSe0uKlE",
+  "last_login": null,
+  "is_superuser": false,
+  "username": "demo",
+  "first_name": "",
+  "last_name": "",
+  "email": "",
+  "is_staff": false,
+  "is_active": true,
+  "date_joined": "2026-12-13T22:58:24.905Z",
+  "groups": [],
+  "user_permissions": []
+ }
+},
+{
+ "model": "core.rating",
+ "pk": 1,
+ "fields": {
+  "user": 1,
+  "movie": 30,
+  "value": 5,
+  "created_at": "2026-12-13T22:58:24.908Z"
+ }
+},
+{
+ "model": "core.rating",
+ "pk": 2,
+ "fields": {
+  "user": 1,
+  "movie": 24,
+  "value": 5,
+  "created_at": "2026-12-13T22:58:24.908Z"
+ }
+},
+{
+ "model": "core.rating",
+ "pk": 3,
+ "fields": {
+  "user": 1,
+  "movie": 50,
+  "value": 5,
+  "created_at": "2026-12-13T22:58:24.908Z"
+ }
+},
+{
+ "model": "core.rating",
+ "pk": 4,
+ "fields": {
+  "user": 1,
+  "movie": 35,
+  "value": 5,
+  "created_at": "2026-12-13T22:58:24.909Z"
+ }
+},
+{
+ "model": "core.useronboarding",
+ "pk": 1,
+ "fields": {
+  "user": 1,
+  "completed": true,
+  "ratings_count": 4,
+  "created_at": "2026-12-13T22:58:24.909Z",
+  "completed_at": null
+ }
+}
+]
