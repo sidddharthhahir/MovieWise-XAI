@@ -1,0 +1,26 @@
+# Keeps the free Render demo awake around the clock, so a visitor clicking
+# "Try it live" on the portfolio doesn't wait ~1 minute for a cold start.
+#
+# Render's free plan gives 750 instance hours per month per workspace; one
+# service awake all month uses at most 744 h (31 days), so this only fits
+# while MovieWise is the only free service running there.
+#
+# Note: GitHub pauses scheduled workflows in a repo with no commits for 60
+# days, and scheduled runs can start a few minutes late. Re-enable it under
+# Actions if it gets paused.
+name: Keep demo warm
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ping MovieWise demo
+        run: curl -fsS -o /dev/null -m 120 -w "moviewise %{http_code} %{time_total}s\n" "https://moviewise-demo.onrender.com/api/trending/?k=1" || true
