@@ -31,6 +31,7 @@ DEMO_USERNAME = "demo"
 if DEMO:
     MIDDLEWARE.insert(MIDDLEWARE.index('django.contrib.auth.middleware.AuthenticationMiddleware') + 1,
                       'core.demo.DemoLoginMiddleware')
+    TEMPLATES[0]['OPTIONS']['context_processors'].append('core.demo.context')
     SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
     CSRF_TRUSTED_ORIGINS = [o.strip() for o in os.getenv("CSRF_TRUSTED_ORIGINS", "").split(",") if o.strip()]
     STATIC_ROOT = BASE_DIR / 'staticfiles'

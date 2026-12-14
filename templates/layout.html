@@ -11,10 +11,14 @@
     <div class="ms-3 d-flex align-items-center gap-2 ms-auto">
       {% if request.user.is_authenticated %}
         <span class="small text-muted">Hi, {{ request.user.username }}</span>
+        {% if DEMO %}
+        <button type="button" id="demoHelp" class="btn btn-sm btn-outline-secondary">What is this?</button>
+        {% else %}
         <form method="post" action="{% url 'logout' %}" class="d-inline">
   {% csrf_token %}
   <button type="submit" class="btn btn-sm btn-outline-danger">Logout</button>
 </form>
+        {% endif %}
 
       {% else %}
         <a class="btn btn-sm btn-outline-primary" href="{% url 'login' %}">Login</a>
@@ -31,6 +35,50 @@
   </div>
 </nav>
 {% block body %}{% endblock %}
+{% if DEMO %}
+<div id="demoWelcome" class="dw-back" hidden>
+  <div class="dw" role="dialog" aria-modal="true" aria-labelledby="dwTitle">
+    <span class="dw-k">Live demo</span>
+    <h2 id="dwTitle">Movie picks that explain themselves</h2>
+    <p>You're signed in as a demo viewer who loves
+      {% for t in DEMO_LOVES %}<b>{{ t }}</b>{% if not forloop.last %}{% if forloop.revcounter == 2 %} and {% else %}, {% endif %}{% endif %}{% endfor %}.
+      “For You” recommends movies for that taste.</p>
+    <span class="dw-k">Try this</span>
+    <p>Click <b>Why?</b> on any “For You” movie to see the pick explained in plain words, from the
+      real factors behind it: the similar movies it found and how much rating, popularity and taste
+      each counted. The explanations were written by a local AI model (Llama 3.2) on my own machine,
+      since this free host can't run it.</p>
+    <p class="dw-note">You can also rate movies with the stars. This is a shared demo account, so
+      ratings reset from time to time.</p>
+    <div class="dw-row">
+      <a href="{{ PORTFOLIO_URL }}">← Back to Sid's portfolio</a>
+      <button type="button" class="btn btn-primary dw-go">Start</button>
+    </div>
+  </div>
+</div>
+<style>
+  .dw-back{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;padding:20px;background:rgba(8,10,20,.6);backdrop-filter:blur(5px)}
+  .dw-back[hidden]{display:none}
+  .dw{width:min(540px,100%);background:var(--bg-secondary,#fff);color:inherit;border-radius:16px;padding:26px;box-shadow:0 30px 80px rgba(0,0,0,.35);border:1px solid rgba(37,99,235,.25)}
+  .dw h2{font-size:22px;font-weight:700;margin:0 0 10px}
+  .dw p{font-size:15px;line-height:1.55;margin:0 0 14px;opacity:.9}
+  .dw-k{display:block;font:600 11px ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-primary,#2563eb);margin:0 0 6px}
+  .dw-note{font-size:13px!important;opacity:.7!important}
+  .dw-row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:6px}
+  .dw-row a{font-size:13.5px}
+</style>
+<script>
+(function(){var el=document.getElementById('demoWelcome');if(!el)return;var K='moviewise_demo_welcome';
+function open(){el.hidden=false;el.querySelector('.dw-go').focus()}
+function close(){el.hidden=true;try{localStorage.setItem(K,'1')}catch(e){}}
+el.addEventListener('click',function(e){if(e.target===el)close()});
+el.querySelector('.dw-go').addEventListener('click',close);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!el.hidden)close()});
+var h=document.getElementById('demoHelp');if(h)h.addEventListener('click',open);
+var seen=false;try{seen=localStorage.getItem(K)==='1'}catch(e){}
+if(!seen&&location.pathname==='/')setTimeout(open,600);})();
+</script>
+{% endif %}
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="/static/app.js"></script>
 </body></html>

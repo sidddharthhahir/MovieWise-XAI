@@ -53,3 +53,12 @@ def record(user_context, movie_context, text):
     data[cache_key(user_context, movie_context)] = text
     CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
     CACHE_PATH.write_text(json.dumps(data, indent=2, ensure_ascii=False), "utf-8")
+
+
+def context(request):
+    """Template context for the demo welcome card (MOVIEWISE_DEMO=1 only)."""
+    from core.models import Rating
+    loves = list(Rating.objects.filter(user__username=settings.DEMO_USERNAME, value__gte=4)
+                 .select_related("movie").order_by("id").values_list("movie__title", flat=True))
+    return {"DEMO": True, "DEMO_LOVES": loves,
+            "PORTFOLIO_URL": "https://claude.ai/artifact/X82yznqKVPJRT4dsMwK7ae"}
