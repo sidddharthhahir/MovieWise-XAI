@@ -9,10 +9,9 @@ services:
     plan: free
     buildCommand: >
       pip install -r requirements_minimal.txt gunicorn whitenoise &&
-      (bash scripts/install_lightfm.sh || echo "LightFM unavailable: using the content-based fallback") &&
+      (pip uninstall -y lightfm || true) &&
       python manage.py migrate --noinput &&
       python manage.py loaddata demo/fixture.json &&
-      (python manage.py train_lightfm --epochs=8 || echo "LightFM training skipped") &&
       python manage.py collectstatic --noinput
     startCommand: gunicorn project.wsgi --bind 0.0.0.0:$PORT --workers 1 --timeout 120
     envVars:
@@ -20,6 +19,12 @@ services:
         value: "3.11.9"
       - key: MOVIEWISE_DEMO
         value: "1"
+      # LightFM's compiled extension dies with SIGILL on Render's runtime CPU
+      # (even built without -march=native), so the hosted demo uses the
+      # content-based recommender. scripts/install_lightfm.sh is kept for hosts
+      # where it works. Locally nothing changes: LightFM is used as before.
+      - key: MOVIEWISE_RECOMMENDER
+        value: "content"
       - key: DEBUG
         value: "0"
       - key: SECRET_KEY

@@ -393,12 +393,15 @@ def recommendations(request):
     k = int(request.GET.get('k', 12))
     user_id = request.user.id if request.user.is_authenticated else 1
     
-    from .lightfm_pipeline import topn_for_user, load_artifacts
+    from .lightfm_pipeline import topn_for_user, load_artifacts, recommender_mode
     
     movies = topn_for_user(user_id, k)
     
-    artifacts = load_artifacts()
-    source = artifacts.get('mode', 'content')
+    if recommender_mode() == "content":
+        source = "content"
+    else:
+        artifacts = load_artifacts()
+        source = artifacts.get('mode', 'content')
     
     recs = []
     for m in movies:

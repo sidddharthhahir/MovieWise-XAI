@@ -52,6 +52,9 @@ def content_based_recommendations(user_id, k=12):
     
     preferred_indices = [all_movies.index(movie) for movie in preferred_movies if movie in all_movies]
     movie_scores = {}
+    # TMDB popularity is unbounded (often in the hundreds) while votes are 0-10;
+    # log-scale it to 0-10 too, or one viral title outranks every similar film.
+    log_max_pop = np.log1p(max((m.popularity or 0) for m in all_movies)) or 1.0
     
     for i, movie in enumerate(all_movies):
         if movie in preferred_movies:
@@ -64,7 +67,7 @@ def content_based_recommendations(user_id, k=12):
         
         avg_similarity = np.mean(similarities) if similarities else 0
 
-        quality_score = (movie.vote or 0) * 0.6 + (movie.popularity or 0) * 0.4
+        quality_score = (movie.vote or 0) * 0.6 + np.log1p(movie.popularity or 0) / log_max_pop * 10 * 0.4
         final_score = avg_similarity * quality_score
         movie_scores[movie.id] = final_score
 
@@ -123,8 +126,16 @@ def train_and_save(epochs=8):
 def load_artifacts():
     if not os.path.exists(ART): train_and_save(epochs=4)
     return joblib.load(ART)
+def recommender_mode():
+    """MOVIEWISE_RECOMMENDER=content skips LightFM entirely (used by the hosted
+    demo, where the compiled LightFM extension crashes on the host's CPU)."""
+    return "content" if os.getenv("MOVIEWISE_RECOMMENDER", "").lower() == "content" else "auto"
+
+
 def topn_for_user(user_id=1, k=12):
     """Get top recommendations using LightFM when available."""
+    if recommender_mode() == "content":
+        return content_based_recommendations(user_id, k)
     artifacts = load_artifacts()
     mode = artifacts.get('mode', 'fallback')
 
