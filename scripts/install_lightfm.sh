@@ -18,5 +18,9 @@ sed -i 's/compile_args += \["-march=native"\]/compile_args += []/' "$work"/light
 if grep -q "march=native" "$work"/lightfm-1.17/setup.py; then
   echo "could not remove -march=native" >&2; exit 1
 fi
-pip install --no-build-isolation "$work"/lightfm-1.17
+# --force-reinstall --no-cache-dir: hosts cache the virtualenv between builds,
+# and an earlier -march=native build of the same version would otherwise be
+# kept as "already satisfied".
+pip uninstall -y lightfm || true
+pip install --force-reinstall --no-deps --no-cache-dir --no-build-isolation "$work"/lightfm-1.17
 python -c "import lightfm; print('LightFM OK', lightfm.__version__)"
