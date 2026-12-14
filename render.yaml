@@ -9,9 +9,7 @@ services:
     plan: free
     buildCommand: >
       pip install -r requirements_minimal.txt gunicorn whitenoise &&
-      pip install "setuptools<70" wheel cython &&
-      (pip install --no-build-isolation "lightfm==1.17" || echo "LightFM unavailable: using the content-based fallback") &&
-      (python -c "import lightfm; print('LightFM OK', lightfm.__version__)" || echo "LightFM import failed") &&
+      (bash scripts/install_lightfm.sh || echo "LightFM unavailable: using the content-based fallback") &&
       python manage.py migrate --noinput &&
       python manage.py loaddata demo/fixture.json &&
       (python manage.py train_lightfm --epochs=8 || echo "LightFM training skipped") &&
