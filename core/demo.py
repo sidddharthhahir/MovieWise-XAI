@@ -61,4 +61,4 @@ def context(request):
     loves = list(Rating.objects.filter(user__username=settings.DEMO_USERNAME, value__gte=4)
                  .select_related("movie").order_by("id").values_list("movie__title", flat=True))
     return {"DEMO": True, "DEMO_LOVES": loves,
-            "PORTFOLIO_URL": "https://claude.ai/artifact/X82yznqKVPJRT4dsMwK7ae"}
+            "PORTFOLIO_URL": "https://siddharthahir.dev/"}
