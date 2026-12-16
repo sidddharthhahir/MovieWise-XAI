@@ -81,7 +81,7 @@ MovieWise-XAI/
 
 ## Development Notes
 
-- No automated test suite is currently included in the repository.
+- `python manage.py test` runs 18 tests: the content-based recommender (similar films rank first, rated films never come back, a viral but barely related title can't win on popularity alone), the explanation scores, the recommendations endpoint and the demo's recorded explanations. They use an in-memory catalogue and never call TMDB, LightFM or Ollama. CI runs them on every push.
 - Use `python manage.py check` after configuration changes to validate Django settings.
 
 ## Public portfolio demo (Render, free)

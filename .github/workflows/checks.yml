@@ -24,3 +24,6 @@ jobs:
 
       - name: Migrations are consistent with models
         run: python manage.py makemigrations --check --dry-run
+
+      - name: Tests
+        run: python manage.py test
