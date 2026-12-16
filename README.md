@@ -99,3 +99,9 @@ hosted demo needs no LLM. Nothing changes locally unless the variable is set.
 
 Explanations for movies outside the recorded set fall back to the RAG + XAI
 explanation, which is labeled as such in the API response (`type`).
+
+## License
+
+The code is under the [MIT License](LICENSE). Movie titles, overviews and posters come from TMDB and stay under TMDB's own terms; that includes the recorded demo data in `demo/`.
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.
